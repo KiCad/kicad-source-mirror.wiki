@@ -23,7 +23,7 @@ Introduction:
     are cross platform and are built using very simple existing wxWidgets APIs.
 
     The KIWAY is an inter-DSO pathway used to both send messages and to retrieve
-    addresses. Address retrieval is the bases for exposing sofware interfaces. A
+    addresses. Address retrieval is the bases for exposing software interfaces. A
     software interface that is built on virtual functions (accessible via
     pointers) is one that you do not have to link to. Limiting what is linked
     speeds software development. Limiting use of software to well defined
