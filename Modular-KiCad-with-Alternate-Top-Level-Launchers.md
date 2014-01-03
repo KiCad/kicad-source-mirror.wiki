@@ -15,7 +15,7 @@ Introduction:
     have been separated into separate link images, i.e. modules (DSO, DLLs,
     bundles). The reason for the smaller modules rather than a larger link image
     is for speed of development and simplicity of software re-use and
-    combinatorial flexibility.
+    combinatorial flexibility and in process inter-module communications.
 
     This KiCad work package describes the simplest solution and migration path
     to that solution. It introduces only two very simple software interfaces:
