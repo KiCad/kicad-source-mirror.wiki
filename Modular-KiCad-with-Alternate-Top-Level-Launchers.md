@@ -78,7 +78,7 @@ Introduction:
     top level window about the project except through files and sockets and
     footprints. Combine cvpcb.so into pcbnew.so, if this happens before the
     cvpcb stub loader, then don't write the stub loader for cvpcb, or the cvpcb
-    stub loader make it load pcbnew.so and jump into the appropriate top level
+    stub loader can be made to load pcbnew.so and jump into the appropriate top level
     window (i.e. CVPCB_FRAME).
 
     B) Finish wxWidgets based single open project manager tasks for end goal B):
