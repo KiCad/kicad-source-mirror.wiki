@@ -19,4 +19,4 @@ Pull
 
 That's it!
 
-The bridge seems to be a bit unstable at the moment, removing `.git/bzr` directory before pulling is recommended.
+The bridge seems to be a bit unstable at the moment, removing `.git/bzr` directory  (if it exists) before pulling is recommended.
