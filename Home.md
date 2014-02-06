@@ -3,7 +3,7 @@ Welcome to the kicad-source-mirror wiki!
 How to update the source mirror
 -------------------------------
 
-Install the official git-bzr bridge that comes along with git. Other plugins are not supported as they produce different commit hashes.
+Install the official git-bzr bridge that comes along with git. Other plugins or scripts (in particular, git-bzr-ng) are not supported as they produce different commit hashes.
 
     sudo apt-get install git-bzr
 
