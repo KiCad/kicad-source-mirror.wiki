@@ -10,17 +10,25 @@ How to update the source mirror
 
 The instructions below are only useful for Kicad developers that have commit rights to the mirror.
 
+'''Initialization''':
+
 Install the official git-bzr bridge that comes along with git. Other plugins or scripts (in particular, git-bzr-ng) are not supported as they produce different commit hashes.
 
     sudo apt-get install git-bzr
 
 Clone this repository
 
-Add a bzr remote:
+Add a bzr remote to the newly created git repository:
 
-    git remote add bzr-upstream bzr::/location/to/your/bzr/checkout
+    git remote add bzr-upstream bzr::/location/to/your/bzr/branch
 
-Pull
+'''Updating'''
+
+Update your Kicad Bazaar branch (cd to /location/to/your/bzr/branch first):
+
+    bzr pull
+
+Pull new changes from the bazaar branch:
 
     git pull bzr-upstream master
 
