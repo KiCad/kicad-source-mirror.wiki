@@ -40,4 +40,4 @@ Push to Github
 
 That's it!
 
-The bridge seems to be a bit unstable at the moment, removing `.git/bzr` directory  (if it exists) before pulling is recommended. This seems to be fixed in Git 1.9 series.
+Only Git 1.9 and newer seems to be stable enough to be usable at the moment. 
